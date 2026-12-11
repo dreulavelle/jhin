@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: peakoss/anti-slop@v0.3.0
+      - uses: peakoss/anti-slop@v0.4.0
         with:
           # four independent checks must fail before any action is taken,
           # so legitimate first-time contributors are not penalized
